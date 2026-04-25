@@ -1,0 +1,64 @@
+﻿@model IEnumerable<OrderModel>
+
+<div class="col-sm-3">
+    @Html.Partial("_Notification")
+</div>
+<div class="row align-items-center mb-3">
+    <div class="col-md-6">
+        <h3>Danh sách đơn hàng</h3>
+    </div>
+    <div class="col-md-6 text-right mt-10">
+        <form asp-area="Admin" asp-controller="Order" asp-action="Index" method="get" class="form-inline justify-content-end">
+            <input type="text" name="searchString" class="form-control form-control-sm mr-2" style="width: 200px;" placeholder="Tìm kiếm..." />
+            <button type="submit" class="btn btn-sm btn-primary">Tìm</button>
+        </form>
+    </div>
+</div>
+@* <div class="row">
+    <div class="col-md-12 mt-n4">
+        <button type="button" class="btn btn-outline-success m-1">
+            <a asp-area="Admin" asp-controller="Order" asp-action="Create">Thêm</a>
+        </button>
+    </div>
+</div> *@
+
+<table class="table">
+    <thead>
+        <tr>
+            <th scope="col">#</th>
+            <th scope="col">Mã đơn hàng</th>
+            <th scope="col"> Tên đơn hàng </th>
+            <th scope="col">Ngày đặt hàng </th>
+            <th scope="col">Trạng thái</th>
+            @* <th scope="col">Quản lý</th> *@
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <th>#</th>
+                <th scope="row">@item.OrderCode</th>
+                <td>@item.UserName</td>
+                <td>@item.CreatedDate</td>
+                   <td>
+                    @if (@item.Status == 1)
+                    {
+                        <spam class="text text-success">Đơn hàng mới</spam>
+                    }
+                    else
+                    {
+                        <spam class="text text-danger">Đơn hàng thành công</spam>
+                    }
+                </td>
+
+                <td class="d-flex justify-content-center">
+                    <div class="btn-group btn-group-sm" role="group">
+                        <a asp-area="Admin" asp-controller="Order" asp-action="ViewOrder" asp-route-ordercode="@item.OrderCode" class="btn btn-outline-primary">Xem</a>
+                        <a asp-area="Admin" asp-controller="Order" asp-action="Delete" asp-route-Id="@item.Id" class="btn btn-outline-danger confirmDeletion">Xóa</a>
+                    </div>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

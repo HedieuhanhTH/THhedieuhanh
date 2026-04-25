@@ -1,0 +1,49 @@
+﻿@model IEnumerable<OrderDetails>
+
+<div class="col-sm-3">
+    @Html.Partial("_Notification")
+</div>
+<div class="row align-items-center mb-3">
+    <div class="col-md-6">
+        <h3>Chi tiết đơn hàng</h3>
+    </div>
+    <div class="col-md-6 text-right mt-10">
+        <form asp-area="Admin" asp-controller="Order" asp-action="Index" method="get" class="form-inline justify-content-end">
+            <input type="text" name="searchString" class="form-control form-control-sm mr-2" style="width: 200px;" placeholder="Tìm kiếm..." />
+            <button type="submit" class="btn btn-sm btn-primary">Tìm</button>
+        </form>
+    </div>
+</div>
+@* <div class="row">
+    <div class="col-md-12 mt-n4">
+        <button type="button" class="btn btn-outline-success m-1">
+            <a asp-area="Admin" asp-controller="Order" asp-action="Create">Thêm</a>
+        </button>
+    </div>
+</div> *@
+
+<table class="table">
+    <thead>
+        <tr>
+            <th scope="col">#</th>
+            <th scope="col">Mã đơn hàng</th>
+            <th scope="col"> Tên người dùng </th>
+            <th scope="col"> Tên sản phẩm </th>
+            <th scope="col">Giá</th> 
+            <th scope="col"> Số lượng</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <th>#</th>
+                <th scope="row">@item.OrderCode</th>
+                <td>@item.UserName</td>
+                <td>@item.Product.Name</td>
+                <td>@item.Price</td>
+                <td>@item.Quantity</td>
+            </tr>
+        }
+    </tbody>
+</table>

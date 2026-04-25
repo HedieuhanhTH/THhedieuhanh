@@ -1,0 +1,45 @@
+﻿
+@model LoginViewModel
+@{
+    ViewData["Title"] = "Đăng nhập";
+}
+<section id="">
+	<!--form-->
+	<div class="container">
+		<div class="row">
+			<div class="col-sm-12 col-sm-offset-1">
+				<div class="login-form">
+					<!--login form-->
+					<h2>Đăng nhập bằng tài khoản của bạn</h2>
+					<div asp-validation-summary="ModelOnly" class="text-danger"> </div>
+					<form asp-action="Login" asp-controller="Account">
+						<div class="row">
+							<div class="col-md-6 mb-3">
+								<label class="form-label">Tên đăng nhập</label>
+								<input asp-for="UserName" class="form-control" placeholder="Nhập tên đăng nhập" />
+								<span asp-validation-for="UserName" class="text-danger small"></span>
+							</div>
+						</div>		
+						<div class="row">
+							<div class="col-md-6 mb-3">
+								<label class="form-label">Mật khẩu</label>
+								<input asp-for="Password" class="form-control" placeholder="Nhập mật khẩu " />
+								<span asp-validation-for="Password" class="text-danger small"></span>
+							</div>
+						</div>
+						<div class="d-flex justify-content-between align-items-center">
+							<button type="submit" class="btn btn-primary">Đăng nhập</button>
+							<a asp-action="Create" asp-controller="Account">Tạo tài khoản mới</a>
+						</div>
+					</form>
+				</div><!--/login form-->
+			</div>
+		</div>
+	</div>
+</section><!--/form-->
+@section Scripts {
+	@{
+		await Html.RenderPartialAsync("_ValidationScriptsPartial");
+	}
+
+}

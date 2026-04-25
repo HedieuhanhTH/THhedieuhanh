@@ -1,0 +1,80 @@
+﻿
+@model ProductModel
+
+<div class="col-sm-3">
+	@Html.Partial("_Notification")
+</div>
+<div class="container">
+    <div class="row mb-4">
+        <div class="col-12">
+            <h3 class="text-center">Sửa sản phẩm</h3>
+        </div>
+    </div>
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <form asp-action="Edit" enctype="multipart/form-data">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Tên Sản Phẩm</label>
+                                <input asp-for="Name" class="form-control" placeholder="Nhập tên sản phẩm" />
+                                <span asp-validation-for="Name" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Giá</label>
+                                <input asp-for="Price" class="form-control" type="number" placeholder="Nhập giá sản phẩm" />
+                                <span asp-validation-for="Price" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Mô Tả</label>
+                            <textarea asp-for="Description" class="form-control" rows="3" placeholder="Nhập mô tả sản phẩm"></textarea>
+                            <span asp-validation-for="Description" class="text-danger small"></span>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Danh Mục</label>
+                                <select asp-for="CategoryId" class="form-select" asp-items="ViewBag.Categories">
+                                    <option value="">--- Chọn danh mục ---</option>
+                                </select>
+                                <span asp-validation-for="CategoryId" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Thương Hiệu</label>
+                                <select asp-for="BrandId" class="form-select" asp-items="ViewBag.Brands">
+                                    <option value="">--- Chọn thương hiệu ---</option>
+                                </select>
+                                <span asp-validation-for="BrandId" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Ảnh Sản Phẩm</label>
+                            <input asp-for="ImageUpload" class="form-control" type="file" accept="image/*" />
+                            <span asp-validation-for="ImageUpload" class="text-danger small"></span>
+                            <img src="~/media/products/@Model.Image" width="40" />
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+                            <button type="submit" class="btn btn-primary">Sửa</button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script src="https://cdn.ckeditor.com/4.22.1/standard/ckeditor.js"></script>
+    <script>
+        CKEDITOR.replace('Description');
+    </script>
+    
+}

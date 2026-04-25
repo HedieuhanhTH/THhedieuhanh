@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|c:\\users\\thaik\\onedrive\\documents\\shop_car\\shop_car\\models\\cartmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|solutionrelative:shop_car\\models\\cartmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|c:\\users\\thaik\\onedrive\\documents\\shop_car\\shop_car\\migrations\\20241222070313_identitymigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|solutionrelative:shop_car\\migrations\\20241222070313_identitymigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|c:\\users\\thaik\\onedrive\\documents\\shop_car\\shop_car\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|solutionrelative:shop_car\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|c:\\users\\thaik\\onedrive\\documents\\shop_car\\shop_car\\migrations\\20241223104200_createcheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|solutionrelative:shop_car\\migrations\\20241223104200_createcheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|c:\\users\\thaik\\onedrive\\documents\\shop_car\\shop_car\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|solutionrelative:shop_car\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|c:\\users\\thaik\\onedrive\\documents\\shop_car\\shop_car\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|solutionrelative:shop_car\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|c:\\users\\thaik\\onedrive\\documents\\shop_car\\shop_car\\areas\\admin\\views\\order\\vieworder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|solutionrelative:shop_car\\areas\\admin\\views\\order\\vieworder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|c:\\users\\thaik\\onedrive\\documents\\shop_car\\shop_car\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|solutionrelative:shop_car\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|c:\\users\\thaik\\onedrive\\documents\\shop_car\\shop_car\\models\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2861045-E515-47F6-A4B6-39F522603EA6}|Shop_Car\\Shop_Car.csproj|solutionrelative:shop_car\\models\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CartModel.cs",
+              "DocumentMoniker": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Models\\CartModel.cs",
+              "RelativeDocumentMoniker": "Shop_Car\\Models\\CartModel.cs",
+              "ToolTip": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Models\\CartModel.cs",
+              "RelativeToolTip": "Shop_Car\\Models\\CartModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T15:46:45.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20241223104200_CreateCheckout.cs",
+              "DocumentMoniker": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Migrations\\20241223104200_CreateCheckout.cs",
+              "RelativeDocumentMoniker": "Shop_Car\\Migrations\\20241223104200_CreateCheckout.cs",
+              "ToolTip": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Migrations\\20241223104200_CreateCheckout.cs",
+              "RelativeToolTip": "Shop_Car\\Migrations\\20241223104200_CreateCheckout.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T15:41:04.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Shop_Car\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Shop_Car\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwDUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T15:41:40.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20241222070313_IdentityMigration.cs",
+              "DocumentMoniker": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Migrations\\20241222070313_IdentityMigration.cs",
+              "RelativeDocumentMoniker": "Shop_Car\\Migrations\\20241222070313_IdentityMigration.cs",
+              "ToolTip": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Migrations\\20241222070313_IdentityMigration.cs",
+              "RelativeToolTip": "Shop_Car\\Migrations\\20241222070313_IdentityMigration.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAgwEYAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T15:41:02.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Shop_Car\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Shop_Car\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-16T15:23:50.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Shop_Car\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Shop_Car\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T15:23:30.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ViewOrder.cshtml",
+              "DocumentMoniker": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Areas\\Admin\\Views\\Order\\ViewOrder.cshtml",
+              "RelativeDocumentMoniker": "Shop_Car\\Areas\\Admin\\Views\\Order\\ViewOrder.cshtml",
+              "ToolTip": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Areas\\Admin\\Views\\Order\\ViewOrder.cshtml",
+              "RelativeToolTip": "Shop_Car\\Areas\\Admin\\Views\\Order\\ViewOrder.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-16T15:17:54.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Shop_Car\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Shop_Car\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T15:17:34.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderDetails.cs",
+              "DocumentMoniker": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Models\\OrderDetails.cs",
+              "RelativeDocumentMoniker": "Shop_Car\\Models\\OrderDetails.cs",
+              "ToolTip": "C:\\Users\\thaik\\OneDrive\\Documents\\Shop_Car\\Shop_Car\\Models\\OrderDetails.cs",
+              "RelativeToolTip": "Shop_Car\\Models\\OrderDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T15:17:13.321Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

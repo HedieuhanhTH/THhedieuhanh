@@ -1,0 +1,50 @@
+﻿@model UserModel
+@{
+	ViewData["Title"] = "Đăng ký";
+}
+<section id="">
+	<!--form-->
+	<div class="container">
+		<div class="row">
+			<div class="col-sm-12 col-sm-offset-1">
+				<div class="signup-form">
+					<!--sign up form-->
+					<h2>Đăng ký người dùng mới</h2>
+					<div asp-validation-summary="ModelOnly" class="text-danger"> </div>
+					<form asp-action="Create" asp-controller="Account">
+						<div class="row">
+							<div class="col-md-6 mb-3">
+								<label class="form-label">Tên đăng nhập</label>
+								<input asp-for="UserName" class="form-control" placeholder="Nhập tên đăng ký" />
+								<span asp-validation-for="UserName" class="text-danger small"></span>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-6 mb-3">
+								<label class="form-label">Email</label>
+								<input asp-for="Email" class="form-control" placeholder="Nhập Email" />
+								<span asp-validation-for="Email" class="text-danger small"></span>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-6 mb-3">
+								<label class="form-label">Mật khẩu</label>
+								<input asp-for="Password" class="form-control" placeholder="Nhập mật khẩu " />
+								<span asp-validation-for="Password" class="text-danger small"></span>
+							</div>
+						</div>
+						<div class="d-flex justify-content-between align-items-center">
+							<button type="submit" class="btn btn-primary">Đăng ký</button>
+						</div>
+					</form>
+				</div><!--/sign up form-->
+			</div>
+		</div>
+	</div>
+</section><!--/form-->
+@section Scripts {
+	@{
+		await Html.RenderPartialAsync("_ValidationScriptsPartial");
+	}
+
+}
